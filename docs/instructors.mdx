@@ -1,0 +1,48 @@
+---
+sidebar_position: 5
+---
+
+# Instructors
+
+export const instructors = [
+  { name: "Eric Bradbury", avatar: "/img/Eric_Bradbury.jpg" },
+  { name: "Steve Hitchen", avatar: "/img/Steve_Hitchen.jpg" },
+  { name: "Phil Hampson", avatar: "/img/Phil_Hampson.jpg" },
+  { name: "Richard Houghton", avatar: "/img/Richard_Houghton.jpg" },
+  { name: "Mike Cooper", avatar: "/img/Mike_Cooper.jpg" },
+  { name: "Bill Shields", avatar: "/img/Bill_Shields.jpg" },
+  { name: "Mark", avatar: "/img/Silhouette.png" },
+  { name: "Michael Payne", avatar: "/img/Silhouette.png" },
+];
+
+<ul
+  style={{
+    display: "grid",
+    gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))",
+    gap: "2rem 1rem",
+    listStyle: "none",
+    padding: 0,
+    margin: "2rem 0",
+  }}
+>
+  {instructors.map(({ name, avatar }) => (
+    <li key={name} style={{ textAlign: "center" }}>
+      <img
+        src={avatar}
+        alt={name}
+        style={{
+          display: "block",
+          width: "100%",
+          maxWidth: "160px",
+          aspectRatio: "1 / 1",
+          objectFit: "cover",
+          margin: "0 auto",
+          borderRadius: "12px",
+          border: "3px solid var(--ifm-color-emphasis-300)",
+          background: "var(--ifm-color-emphasis-200)",
+        }}
+      />
+      <div style={{ marginTop: "0.75rem", fontWeight: 600 }}>{name}</div>
+    </li>
+  ))}
+</ul>
