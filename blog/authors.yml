@@ -23,3 +23,15 @@ slorber:
     linkedin: sebastienlorber
     github: slorber
     newsletter: https://thisweekinreact.com
+
+wigan:
+  name: Wigan Canoeing Group
+  title: Club
+  url: https://linkedin.com/in/yangshun
+  image_url: /img/logo.jpg
+  page: true
+  socials:
+    x: yangshunz
+    linkedin: yangshun
+    github: yangshun
+    newsletter: https://www.greatfrontend.com
