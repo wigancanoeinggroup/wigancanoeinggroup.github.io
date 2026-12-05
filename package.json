@@ -1,5 +1,5 @@
 {
-  "name": ".",
+  "name": "wigancanoeinggroup",
   "version": "0.0.0",
   "private": true,
   "scripts": {
@@ -47,6 +47,14 @@
     ]
   },
   "engines": {
-    "node": ">=20.0"
+    "node": ">=26.0"
+  },
+  "packageManager": "pnpm@12.23.0",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^26.0.0",
+      "onFail": "download"
+    }
   }
 }
