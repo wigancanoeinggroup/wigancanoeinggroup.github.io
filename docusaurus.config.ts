@@ -6,7 +6,8 @@ import type * as Preset from "@docusaurus/preset-classic";
 
 const config: Config = {
   title: "Wigan Canoeing Group",
-  tagline: "Dinosaurs are cool",
+  tagline:
+    "Wigan Canoeing Group is a Kayaking, Canoeing and Stand-Up Paddle Boarding (SUP) recreation club which is based at Scotmans Flash, Wigan.",
   favicon: "img/favicon.ico",
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -15,15 +16,15 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: "https://your-docusaurus-site.example.com",
+  url: "https://wigancanoeinggroup.github.io",
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: "/",
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: "facebook", // Usually your GitHub org/user name.
-  projectName: "docusaurus", // Usually your repo name.
+  organizationName: "wigancanoeinggroup", // Usually your GitHub org/user name.
+  projectName: "wigancanoeinggroup.github.io", // Usually your repo name.
 
   onBrokenLinks: "throw",
 
@@ -88,18 +89,13 @@ const config: Config = {
           label: "Welcome",
         },
         { to: "/blog", label: "Blog", position: "left" },
-        {
-          href: "https://github.com/facebook/docusaurus",
-          label: "GitHub",
-          position: "right",
-        },
       ],
     },
     footer: {
       style: "dark",
       links: [
         {
-          title: "Docs",
+          title: "Club",
           items: [
             {
               label: "Welcome",
@@ -126,7 +122,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Wigan Canoeing Group.`,
     },
     prism: {
       theme: prismThemes.github,
