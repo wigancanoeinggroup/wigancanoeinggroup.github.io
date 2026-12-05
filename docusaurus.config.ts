@@ -103,7 +103,7 @@ const config: Config = {
           items: [
             {
               label: "Welcome",
-              to: "/docs/welcome",
+              to: "/docs",
             },
           ],
         },
